@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Lynx</string>
+    <string name="yandex_maps_api_key">80f5de14-86ac-4eac-8a93-78eb09849437</string>
+    <string name="title_activity_maps">Maps</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="default_web_client_id">173050789811-q3qpoirmg96e8chpe8snl7f039prilng.apps.googleusercontent.com</string>
+</resources>

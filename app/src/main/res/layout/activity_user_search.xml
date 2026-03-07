@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".UserSearchActivity">
+
+    <!-- Заголовок -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="32dp"
+        android:text="Найти пользователя"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:fontFamily="@font/manrope"
+        android:gravity="center" />
+
+    <!-- Поиск -->
+    <EditText
+        android:id="@+id/searchEditText"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_below="@id/titleText"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="24dp"
+        android:hint="Имя или телефон (+79001234567)"
+        android:padding="16dp"
+        android:background="@drawable/search_background"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:textColorHint="#999999"
+        android:fontFamily="@font/manrope"
+        android:inputType="text" />
+
+    <!-- ProgressBar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/searchEditText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:visibility="gone" />
+
+    <!-- Пустой список -->
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/progressBar"
+        android:layout_centerInParent="true"
+        android:text="Начните вводить имя пользователя"
+        android:textSize="16sp"
+        android:textColor="#999999"
+        android:fontFamily="@font/manrope"
+        android:gravity="center"
+        android:visibility="visible" />
+
+    <!-- RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/usersRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/progressBar"
+        android:layout_above="@id/bottomSection"
+        android:clipToPadding="false"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="20dp"
+        android:visibility="gone" />
+
+    <!-- Нижняя панель навигации -->
+    <LinearLayout
+        android:id="@+id/bottomSection"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="35dp"
+        android:layout_marginBottom="65dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:background="@drawable/tool_bar">
+
+        <ImageView
+            android:onClick="onHomeClick"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/home"
+            android:layout_margin="13dp"
+            android:layout_gravity="center"/>
+        <Space
+            android:layout_width="10dp"
+            android:layout_height="0dp"/>
+        <ImageView
+            android:onClick="onMapClick"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@drawable/geolocation"
+            android:layout_margin="13dp"
+            android:layout_gravity="center"/>
+        <Space
+            android:layout_width="10dp"
+            android:layout_height="0dp"/>
+        <ImageView
+            android:onClick="onPostAddClick"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@drawable/addp"
+            android:layout_margin="13dp"
+            android:layout_gravity="center"/>
+
+        <Space
+            android:layout_width="10dp"
+            android:layout_height="0dp"/>
+
+        <ImageView
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_gravity="center"
+            android:layout_margin="13dp"
+            android:onClick="onChatClick"
+            android:src="@drawable/chats" />
+        <Space
+            android:layout_width="10dp"
+            android:layout_height="0dp"/>
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:onClick="onProfileClick"
+            android:src="@drawable/pro" />
+    </LinearLayout>
+
+</RelativeLayout>
